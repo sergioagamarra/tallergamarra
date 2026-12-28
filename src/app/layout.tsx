@@ -19,7 +19,9 @@ export const metadata: Metadata = {
   title: "Taller Gamarra — Servicio rápido y confiable",
   description:
     "Mecánica general, diagnóstico, frenos, tren delantero y mantenimiento. Turnos por WhatsApp o formulario.",
-  icons: [{ rel: "icon", url: "/icon.svg" }],
+  icons: {
+    icon: "/icon.svg",
+  },
 };
 
 export default function RootLayout({
