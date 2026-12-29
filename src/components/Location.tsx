@@ -52,7 +52,7 @@ export default function Location() {
               </li>
               <li className="flex items-start gap-3">
                 <IconPhone className="mt-0.5 h-5 w-5 text-brand" />
-                <span>388-4596172</span>
+                <span>388-4768087</span>
               </li>
               <li className="flex items-start gap-3">
                 <IconMail className="mt-0.5 h-5 w-5 text-brand" />
